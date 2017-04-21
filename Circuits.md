@@ -1,4 +1,4 @@
-###Circuits
+### Circuits
 To create a circuit, you have to do this:
 
 `circ circuit_name(arg1, arg2...)->{what the function does}`
