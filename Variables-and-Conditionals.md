@@ -1,11 +1,11 @@
-###Variables
+### Variables
 To create a variable:
 
 `var var_name=value`
 
 `var` is the variable declaration.
 
-###Conditions
+### Conditions
 To create a condition:
 
 `cond arg->{executed if arg = 1}/{executed if arg = 0}`
